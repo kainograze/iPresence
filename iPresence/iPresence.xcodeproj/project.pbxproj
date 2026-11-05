@@ -13,14 +13,14 @@
 		9DA93C2B2F341B050065B703 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 9DA93C292F341B050065B703 /* InfoPlist.strings */; };
 		9DA93C2D2F341B050065B703 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 9DA93C2C2F341B050065B703 /* main.m */; };
 		9DA93C312F341B050065B703 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 9DA93C302F341B050065B703 /* AppDelegate.m */; };
-		9DA93C342F341B050065B703 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9DA93C322F341B050065B703 /* Main.storyboard */; };
-		9DA93C372F341B050065B703 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 9DA93C362F341B050065B703 /* ViewController.m */; };
 		9DA93C392F341B050065B703 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9DA93C382F341B050065B703 /* Images.xcassets */; };
 		9DA93C402F341B050065B703 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9DA93C3F2F341B050065B703 /* XCTest.framework */; };
 		9DA93C412F341B050065B703 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9DA93C202F341B050065B703 /* Foundation.framework */; };
 		9DA93C422F341B050065B703 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9DA93C242F341B050065B703 /* UIKit.framework */; };
 		9DA93C4A2F341B050065B703 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 9DA93C482F341B050065B703 /* InfoPlist.strings */; };
 		9DA93C4C2F341B050065B703 /* iPresenceTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 9DA93C4B2F341B050065B703 /* iPresenceTests.m */; };
+		9DAEE556309B71C6006819C5 /* ViewControllerNEW.m in Sources */ = {isa = PBXBuildFile; fileRef = 9DAEE554309B71C6006819C5 /* ViewControllerNEW.m */; };
+		9DAEE557309B71C6006819C5 /* ViewControllerNEW.xib in Resources */ = {isa = PBXBuildFile; fileRef = 9DAEE555309B71C6006819C5 /* ViewControllerNEW.xib */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,15 +44,15 @@
 		9DA93C2E2F341B050065B703 /* iPresence-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "iPresence-Prefix.pch"; sourceTree = "<group>"; };
 		9DA93C2F2F341B050065B703 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		9DA93C302F341B050065B703 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
-		9DA93C332F341B050065B703 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		9DA93C352F341B050065B703 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
-		9DA93C362F341B050065B703 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
 		9DA93C382F341B050065B703 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
 		9DA93C3E2F341B050065B703 /* iPresenceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iPresenceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9DA93C3F2F341B050065B703 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = Library/Frameworks/XCTest.framework; sourceTree = DEVELOPER_DIR; };
 		9DA93C472F341B050065B703 /* iPresenceTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "iPresenceTests-Info.plist"; sourceTree = "<group>"; };
 		9DA93C492F341B050065B703 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		9DA93C4B2F341B050065B703 /* iPresenceTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = iPresenceTests.m; sourceTree = "<group>"; };
+		9DAEE553309B71C6006819C5 /* ViewControllerNEW.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ViewControllerNEW.h; path = ../ViewControllerNEW.h; sourceTree = "<group>"; };
+		9DAEE554309B71C6006819C5 /* ViewControllerNEW.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = ViewControllerNEW.m; path = ../ViewControllerNEW.m; sourceTree = "<group>"; };
+		9DAEE555309B71C6006819C5 /* ViewControllerNEW.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; name = ViewControllerNEW.xib; path = ../ViewControllerNEW.xib; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -112,11 +112,11 @@
 		9DA93C262F341B050065B703 /* iPresence */ = {
 			isa = PBXGroup;
 			children = (
+				9DAEE553309B71C6006819C5 /* ViewControllerNEW.h */,
+				9DAEE554309B71C6006819C5 /* ViewControllerNEW.m */,
+				9DAEE555309B71C6006819C5 /* ViewControllerNEW.xib */,
 				9DA93C2F2F341B050065B703 /* AppDelegate.h */,
 				9DA93C302F341B050065B703 /* AppDelegate.m */,
-				9DA93C322F341B050065B703 /* Main.storyboard */,
-				9DA93C352F341B050065B703 /* ViewController.h */,
-				9DA93C362F341B050065B703 /* ViewController.m */,
 				9DA93C382F341B050065B703 /* Images.xcassets */,
 				9DA93C272F341B050065B703 /* Supporting Files */,
 			);
@@ -230,7 +230,7 @@
 			files = (
 				9DA93C392F341B050065B703 /* Images.xcassets in Resources */,
 				9DA93C2B2F341B050065B703 /* InfoPlist.strings in Resources */,
-				9DA93C342F341B050065B703 /* Main.storyboard in Resources */,
+				9DAEE557309B71C6006819C5 /* ViewControllerNEW.xib in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,9 +249,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9DA93C372F341B050065B703 /* ViewController.m in Sources */,
 				9DA93C312F341B050065B703 /* AppDelegate.m in Sources */,
 				9DA93C2D2F341B050065B703 /* main.m in Sources */,
+				9DAEE556309B71C6006819C5 /* ViewControllerNEW.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -280,14 +280,6 @@
 				9DA93C2A2F341B050065B703 /* en */,
 			);
 			name = InfoPlist.strings;
-			sourceTree = "<group>";
-		};
-		9DA93C322F341B050065B703 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				9DA93C332F341B050065B703 /* Base */,
-			);
-			name = Main.storyboard;
 			sourceTree = "<group>";
 		};
 		9DA93C482F341B050065B703 /* InfoPlist.strings */ = {
@@ -374,13 +366,15 @@
 		9DA93C502F341B050065B703 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "iPresence/iPresence-Prefix.pch";
 				INFOPLIST_FILE = "iPresence/iPresence-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALID_ARCHS = "armv7 armv7s";
 				WRAPPER_EXTENSION = app;
 			};
 			name = Debug;
@@ -388,13 +382,15 @@
 		9DA93C512F341B050065B703 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "iPresence/iPresence-Prefix.pch";
 				INFOPLIST_FILE = "iPresence/iPresence-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 5.0;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				VALID_ARCHS = "armv7 armv7s";
 				WRAPPER_EXTENSION = app;
 			};
 			name = Release;

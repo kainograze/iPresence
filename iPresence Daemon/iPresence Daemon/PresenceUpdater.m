@@ -119,11 +119,7 @@ eu nao sei como fazer isso
           @{
               @"start": self.currentState[@"metadata"][@"start"],
               @"end": self.currentState[@"metadata"][@"end"]
-            },
-      @"assets":
-          @{
-              @"large_text": textAsset
-          }
+            }		
       };
     
     return json;

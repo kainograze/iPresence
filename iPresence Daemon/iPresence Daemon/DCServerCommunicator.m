@@ -59,6 +59,8 @@
         sharedInstance.Active = NO;
         sharedInstance.reconnectAttempts = 0;
         sharedInstance.forcingReconnect = NO;
+        sharedInstance.sessionId = nil;
+        sharedInstance.sequenceNumber = 0;
     });
     
     return sharedInstance;
@@ -102,10 +104,29 @@
     if (self.state == DCConnectionStateDisconnected || self.state == DCConnectionStateReconnecting)
         return;
     
-    NSLog(@"websocket closed unexpectedly, reconnecting");
-    [self reconnect];
+    switch (code)
+    {
+        case 4004:
+        {
+            // token is invalid, the communicator shouldn't reconnect until the token is changed.
+            dispatch_async(dispatch_get_main_queue(),^{
+                [NSNotificationCenter.defaultCenter postNotificationName:@"disconnected" object:self];
+            });
+            self.Active = NO;
+            self.state = DCConnectionStateDisconnected;
+            [self disconnect];
+        }
+            break;
+            
+        default:
+        {
+            NSLog(@"websocket closed unexpectedly, reconnecting");
+            
+            [self reconnect];
+        }
+            break;
+    }
 }
-
 - (void) processTextCallback: (NSString*)responseString
 {
     // Parse JSON to a dictionary
@@ -158,7 +179,7 @@
                 dispatch_async(dispatch_get_main_queue(),^{
                     [NSNotificationCenter.defaultCenter postNotificationName:@"connected" object:self];
                 });
-                //[self testActivityJson];
+                // [self testActivityJson];
             }
             else if ([t isEqualToString: @"RESUMED"])
             {
@@ -350,6 +371,13 @@
 {
     [Logger Log:[NSString stringWithFormat:@"Identify cooldown %s", self.identifyCooldownActive ? "true" : "false"]];
     
+    if ((!self.sequenceNumber || self.sessionId == nil) && !self.forcingReconnect)
+    {
+        // avoids exceptions
+        [self forceReconnect];
+        return;
+    }
+    
     self.state = DCConnectionStateReconnecting;
     
     dispatch_async(dispatch_get_main_queue(),^{
@@ -454,7 +482,7 @@
                       @"details": @"song",
                       @"assets":
                       @{
-                          @"large_image": @"https://mondiniplantas.cdn.magazord.com.br/img/2025/09/produto/7521/banana-caturra-nanica.jpg?ims=800x800",
+                          @"large_image": @"https://i.scdn.co/image/ab67616d0000b2735ac2c6a71a5882025e438424",
                           @"large_text": @"bleh"
                       },
                       @"timestamps":
